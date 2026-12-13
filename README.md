@@ -36,7 +36,11 @@ To make agricultural knowledge, technology, and smart farming solutions accessib
 
 ## 📌 Project Status
 
-Currently under development.
+Ready for preview and deployment to GitHub Pages.
+
+## 🚀 Deploy
+
+Pushes to `main` automatically build and publish the app through the GitHub Actions workflow in `.github/workflows/deploy.yml`.
 
 ## 🤝 Contributing
 
